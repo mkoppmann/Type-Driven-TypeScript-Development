@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "strict": false,
+    "exactOptionalPropertyTypes": false,
+    "strictNullChecks": false // set me to true
+  },
+  "include": ["./*.ts"],
+  "exclude": []
+}

@@ -1,0 +1,22 @@
+{
+  "type": "module",
+  "scripts": {
+    "typecheck:0-introduction": "tsc -p examples/0-introduction/tsconfig.json --noEmit",
+    "typecheck:1-no-implicit-any": "tsc -p examples/1-no-implicit-any/tsconfig.json --noEmit",
+    "typecheck:2-strict-null-checks": "tsc -p examples/2-strict-null-checks/tsconfig.json --noEmit",
+    "typecheck:3-sum-types": "tsc --noEmit examples/3-sum-types/*.ts",
+    "typecheck:4-smart-constructors": "tsc --noEmit examples/4-smart-constructors/*.ts",
+    "typecheck:5-result-types": "tsc --noEmit examples/5-result-types/*.ts",
+    "typecheck:6-eliminate-boolean-flags": "tsc --noEmit examples/6-eliminate-boolean-flags/*.ts",
+    "typecheck:7-type-safe-ids": "tsc --noEmit examples/7-type-safe-ids/*.ts",
+    "typecheck:8-enforce-business-rules": "tsc --noEmit examples/8-enforce-business-rules/*.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  }
+}
