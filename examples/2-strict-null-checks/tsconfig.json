@@ -2,8 +2,8 @@
   "extends": "../../tsconfig.json",
   "compilerOptions": {
     "strict": false,
-    "exactOptionalPropertyTypes": false,
-    "strictNullChecks": false // set me to true
+    "strictNullChecks": false, // set me to true
+    "exactOptionalPropertyTypes": false // also set me to true (but later)
   },
   "include": ["./*.ts"],
   "exclude": []
