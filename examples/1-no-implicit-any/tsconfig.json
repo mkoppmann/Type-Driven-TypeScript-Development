@@ -2,6 +2,7 @@
   "extends": "../../tsconfig.json",
   "compilerOptions": {
     "strict": false,
+    "exactOptionalPropertyTypes": false,
     "noImplicitAny": false // set me to true
   },
   "include": ["./*.ts"],
