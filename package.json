@@ -4,12 +4,12 @@
     "typecheck:0-introduction": "tsc -p examples/0-introduction/tsconfig.json --noEmit",
     "typecheck:1-no-implicit-any": "tsc -p examples/1-no-implicit-any/tsconfig.json --noEmit",
     "typecheck:2-strict-null-checks": "tsc -p examples/2-strict-null-checks/tsconfig.json --noEmit",
-    "typecheck:3-sum-types": "tsc --noEmit examples/3-sum-types/*.ts",
-    "typecheck:4-smart-constructors": "tsc --noEmit examples/4-smart-constructors/*.ts",
-    "typecheck:5-result-types": "tsc --noEmit examples/5-result-types/*.ts",
-    "typecheck:6-eliminate-boolean-flags": "tsc --noEmit examples/6-eliminate-boolean-flags/*.ts",
-    "typecheck:7-type-safe-ids": "tsc --noEmit examples/7-type-safe-ids/*.ts",
-    "typecheck:8-enforce-business-rules": "tsc --noEmit examples/8-enforce-business-rules/*.ts"
+    "typecheck:3-sum-types": "tsc -p examples/3-sum-types/tsconfig.json --noEmit",
+    "typecheck:4-smart-constructors": "tsc -p examples/4-smart-constructors/tsconfig.json --noEmit",
+    "typecheck:5-result-types": "tsc -p examples/5-result-types/tsconfig.json --noEmit",
+    "typecheck:6-eliminate-boolean-flags": "tsc -p examples/6-eliminate-boolean-flags/tsconfig.json --noEmit",
+    "typecheck:7-type-safe-ids": "tsc -p examples/7-type-safe-ids/tsconfig.json --noEmit",
+    "typecheck:8-enforce-business-rules": "tsc -p examples/8-enforce-business-rules/tsconfig.json --noEmit"
   },
   "devDependencies": {
     "@types/node": "^25.3.3",
